@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+
+  log-generator:
+    image: python:3.11
+    working_dir: /app
+    volumes:
+      - ./log-generator:/app
+      - ./logs:/logs
+    command: python app.py
+
+  log-collector:
+    image: python:3.11
+    working_dir: /app
+    volumes:
+      - ./log-collector:/app
+      - ./logs:/logs
+    command: python collector.py
+
+  alert-engine:
+    image: python:3.11
+    working_dir: /app
+    volumes:
+      - ./alert-engine:/app
+      - ./logs:/logs
+    command: python alert.py

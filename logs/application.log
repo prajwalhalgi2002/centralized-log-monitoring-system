@@ -1,0 +1,585 @@
+2026-06-07 17:43:25,129 - ERROR - Database Connection Failed
+2026-06-07 17:43:27,131 - INFO - User Login Successful
+2026-06-07 17:43:29,133 - INFO - Database Connected
+2026-06-07 17:43:31,134 - INFO - Server Started
+2026-06-07 17:43:33,136 - INFO - Server Started
+2026-06-07 17:43:35,137 - INFO - Database Connected
+2026-06-07 17:43:37,139 - INFO - Server Started
+2026-06-07 17:43:39,141 - INFO - User Login Successful
+2026-06-07 17:43:41,142 - INFO - API Request Received
+2026-06-07 17:43:43,144 - INFO - User Login Successful
+2026-06-07 17:43:45,145 - INFO - API Request Received
+2026-06-07 17:43:47,146 - INFO - Payment Processed
+2026-06-07 17:43:49,146 - INFO - Database Connected
+2026-06-07 17:43:51,148 - INFO - User Login Successful
+2026-06-07 17:43:53,155 - INFO - User Login Successful
+2026-06-07 17:43:55,156 - INFO - Payment Processed
+2026-06-07 17:43:57,158 - INFO - User Login Successful
+2026-06-07 17:43:59,160 - INFO - User Login Successful
+2026-06-07 17:44:01,162 - INFO - Payment Processed
+2026-06-07 17:44:03,163 - INFO - User Login Successful
+2026-06-07 17:44:05,165 - INFO - Server Started
+2026-06-07 17:44:07,166 - INFO - User Login Successful
+2026-06-07 17:44:09,168 - ERROR - Database Connection Failed
+2026-06-07 17:44:11,170 - INFO - Server Started
+2026-06-07 17:44:13,172 - INFO - User Login Successful
+2026-06-07 17:44:15,174 - INFO - Database Connected
+2026-06-07 17:44:17,176 - ERROR - Authentication Failed
+2026-06-07 17:44:19,175 - ERROR - Internal Server Error
+2026-06-07 17:44:21,177 - INFO - Payment Processed
+2026-06-07 17:44:23,178 - INFO - Server Started
+2026-06-07 17:44:25,180 - ERROR - Authentication Failed
+2026-06-07 17:44:27,181 - ERROR - Database Connection Failed
+2026-06-07 17:44:29,183 - INFO - API Request Received
+2026-06-07 17:44:31,185 - ERROR - Internal Server Error
+2026-06-07 17:44:33,187 - INFO - Database Connected
+2026-06-07 17:44:35,188 - INFO - Server Started
+2026-06-07 17:44:37,190 - INFO - Database Connected
+2026-06-07 17:44:39,192 - INFO - Database Connected
+2026-06-07 17:44:41,193 - INFO - Server Started
+2026-06-07 17:44:43,195 - ERROR - API Timeout
+2026-06-07 17:44:45,197 - INFO - Payment Processed
+2026-06-07 17:44:47,199 - INFO - User Login Successful
+2026-06-07 17:44:49,200 - INFO - API Request Received
+2026-06-07 17:44:51,203 - INFO - Database Connected
+2026-06-07 17:44:53,205 - INFO - Payment Processed
+2026-06-07 17:44:55,206 - ERROR - Internal Server Error
+2026-06-07 17:44:57,208 - INFO - Payment Processed
+2026-06-07 17:44:59,210 - INFO - Payment Processed
+2026-06-07 17:45:01,211 - INFO - Database Connected
+2026-06-07 17:45:03,213 - INFO - Database Connected
+2026-06-07 17:45:05,215 - ERROR - Database Connection Failed
+2026-06-07 17:45:07,216 - INFO - Database Connected
+2026-06-07 17:45:09,218 - INFO - User Login Successful
+2026-06-07 17:45:11,220 - ERROR - Database Connection Failed
+2026-06-07 17:45:13,222 - ERROR - API Timeout
+2026-06-07 17:45:15,223 - INFO - Database Connected
+2026-06-07 17:45:17,225 - INFO - API Request Received
+2026-06-07 17:45:19,223 - INFO - User Login Successful
+2026-06-07 17:45:21,225 - ERROR - API Timeout
+2026-06-07 17:45:23,227 - INFO - Server Started
+2026-06-07 17:45:25,229 - INFO - User Login Successful
+2026-06-07 17:45:27,230 - INFO - Payment Processed
+2026-06-07 17:45:29,231 - INFO - API Request Received
+2026-06-07 17:45:31,233 - INFO - User Login Successful
+2026-06-07 17:45:33,235 - INFO - API Request Received
+2026-06-07 17:45:35,236 - INFO - Database Connected
+2026-06-07 17:45:37,238 - INFO - Payment Processed
+2026-06-07 17:45:39,239 - INFO - User Login Successful
+2026-06-07 17:45:41,241 - INFO - Payment Processed
+2026-06-07 17:45:43,243 - INFO - Server Started
+2026-06-07 17:45:45,245 - ERROR - Authentication Failed
+2026-06-07 17:45:47,247 - INFO - Server Started
+2026-06-07 17:45:49,248 - ERROR - Database Connection Failed
+2026-06-07 17:45:51,249 - INFO - Server Started
+2026-06-07 17:45:53,251 - INFO - Payment Processed
+2026-06-07 17:45:55,252 - INFO - API Request Received
+2026-06-07 17:45:57,254 - INFO - API Request Received
+2026-06-07 17:45:59,257 - INFO - Payment Processed
+2026-06-07 17:46:01,259 - ERROR - Database Connection Failed
+2026-06-07 17:46:03,261 - INFO - Payment Processed
+2026-06-07 17:46:05,263 - INFO - Database Connected
+2026-06-07 17:46:07,265 - INFO - User Login Successful
+2026-06-07 17:46:09,267 - INFO - API Request Received
+2026-06-07 17:46:11,269 - INFO - Database Connected
+2026-06-07 17:46:13,270 - INFO - Server Started
+2026-06-07 17:46:15,272 - INFO - User Login Successful
+2026-06-07 17:46:17,273 - INFO - API Request Received
+2026-06-07 17:46:19,272 - ERROR - Internal Server Error
+2026-06-07 17:46:21,273 - INFO - API Request Received
+2026-06-07 17:46:23,275 - INFO - User Login Successful
+2026-06-07 17:46:25,276 - INFO - Server Started
+2026-06-07 17:46:27,280 - INFO - Server Started
+2026-06-07 17:46:29,281 - INFO - Database Connected
+2026-06-07 17:46:31,282 - ERROR - Internal Server Error
+2026-06-07 17:46:33,284 - ERROR - API Timeout
+2026-06-07 17:46:35,285 - INFO - Payment Processed
+2026-06-07 17:46:37,287 - INFO - Payment Processed
+2026-06-07 17:46:39,289 - INFO - Database Connected
+2026-06-07 17:46:41,290 - INFO - API Request Received
+2026-06-07 17:46:43,292 - INFO - Payment Processed
+2026-06-07 17:46:45,293 - INFO - Payment Processed
+2026-06-07 17:46:47,295 - INFO - API Request Received
+2026-06-07 17:46:49,295 - INFO - User Login Successful
+2026-06-07 17:46:51,296 - INFO - Server Started
+2026-06-07 17:46:53,298 - INFO - Database Connected
+2026-06-07 17:46:55,300 - INFO - Database Connected
+2026-06-07 17:46:57,302 - INFO - Payment Processed
+2026-06-07 17:46:59,304 - INFO - API Request Received
+2026-06-07 17:47:01,306 - ERROR - API Timeout
+2026-06-07 17:47:03,308 - INFO - Server Started
+2026-06-07 17:47:05,309 - INFO - Server Started
+2026-06-07 17:47:07,310 - INFO - Database Connected
+2026-06-07 17:47:09,312 - INFO - API Request Received
+2026-06-07 17:47:11,313 - ERROR - Internal Server Error
+2026-06-07 17:47:13,315 - INFO - API Request Received
+2026-06-07 17:47:15,317 - INFO - API Request Received
+2026-06-07 17:47:17,318 - INFO - API Request Received
+2026-06-07 17:47:19,334 - INFO - Database Connected
+2026-06-07 17:47:21,335 - INFO - Database Connected
+2026-06-07 17:47:23,337 - ERROR - API Timeout
+2026-06-07 17:47:25,338 - INFO - API Request Received
+2026-06-07 17:47:27,339 - INFO - Database Connected
+2026-06-07 17:47:29,341 - ERROR - API Timeout
+2026-06-07 17:47:31,342 - INFO - Server Started
+2026-06-07 17:47:33,344 - INFO - API Request Received
+2026-06-07 17:47:35,345 - INFO - Server Started
+2026-06-07 17:47:37,347 - INFO - Payment Processed
+2026-06-07 17:47:39,348 - INFO - User Login Successful
+2026-06-07 17:47:41,349 - INFO - User Login Successful
+2026-06-07 17:47:43,351 - INFO - API Request Received
+2026-06-07 17:47:45,353 - INFO - Database Connected
+2026-06-07 17:47:47,354 - INFO - Payment Processed
+2026-06-07 17:47:49,354 - INFO - Server Started
+2026-06-07 17:47:51,356 - INFO - API Request Received
+2026-06-07 17:47:53,358 - INFO - Server Started
+2026-06-07 17:47:55,360 - ERROR - Internal Server Error
+2026-06-07 17:47:57,361 - INFO - Server Started
+2026-06-07 17:47:59,364 - INFO - Payment Processed
+2026-06-07 17:48:01,365 - INFO - Database Connected
+2026-06-07 17:48:03,367 - INFO - Payment Processed
+2026-06-07 17:48:05,368 - INFO - Payment Processed
+2026-06-07 17:48:07,370 - INFO - User Login Successful
+2026-06-07 17:48:09,371 - ERROR - Database Connection Failed
+2026-06-07 17:48:11,373 - INFO - API Request Received
+2026-06-07 17:48:13,375 - INFO - Payment Processed
+2026-06-07 17:48:15,377 - INFO - Server Started
+2026-06-07 17:48:17,378 - INFO - API Request Received
+2026-06-07 17:48:19,378 - INFO - Payment Processed
+2026-06-07 17:48:21,380 - INFO - API Request Received
+2026-06-07 17:48:23,382 - INFO - Server Started
+2026-06-07 17:48:25,384 - INFO - Server Started
+2026-06-07 17:48:27,386 - INFO - User Login Successful
+2026-06-07 17:48:29,388 - INFO - Server Started
+2026-06-07 17:48:31,390 - INFO - Server Started
+2026-06-07 17:48:33,391 - INFO - API Request Received
+2026-06-07 17:48:35,393 - INFO - Server Started
+2026-06-07 17:48:37,394 - INFO - Payment Processed
+2026-06-07 17:48:39,396 - INFO - User Login Successful
+2026-06-07 17:48:41,398 - ERROR - API Timeout
+2026-06-07 17:48:43,399 - INFO - Server Started
+2026-06-07 17:48:45,401 - INFO - Database Connected
+2026-06-07 17:48:47,403 - INFO - User Login Successful
+2026-06-07 17:48:49,401 - INFO - User Login Successful
+2026-06-07 17:48:51,403 - INFO - API Request Received
+2026-06-07 17:48:53,405 - ERROR - API Timeout
+2026-06-07 17:48:55,406 - INFO - Payment Processed
+2026-06-07 17:48:57,407 - INFO - Database Connected
+2026-06-07 17:48:59,409 - ERROR - Authentication Failed
+2026-06-07 17:49:01,411 - INFO - User Login Successful
+2026-06-07 17:49:03,414 - ERROR - Authentication Failed
+2026-06-07 17:49:05,416 - INFO - Server Started
+2026-06-07 17:49:07,418 - INFO - Server Started
+2026-06-07 17:49:09,419 - INFO - User Login Successful
+2026-06-07 17:49:11,421 - INFO - Database Connected
+2026-06-07 17:49:13,423 - INFO - API Request Received
+2026-06-07 17:49:15,424 - ERROR - Internal Server Error
+2026-06-07 17:49:17,425 - INFO - Database Connected
+2026-06-07 17:49:19,425 - INFO - Server Started
+2026-06-07 17:49:21,426 - INFO - Payment Processed
+2026-06-07 17:49:23,428 - INFO - API Request Received
+2026-06-07 17:49:25,430 - INFO - Database Connected
+2026-06-07 17:49:27,431 - INFO - User Login Successful
+2026-06-07 17:49:29,433 - INFO - User Login Successful
+2026-06-07 17:49:31,434 - INFO - Database Connected
+2026-06-07 17:49:33,436 - ERROR - Database Connection Failed
+2026-06-07 17:49:35,438 - ERROR - Authentication Failed
+2026-06-07 17:49:37,439 - INFO - Database Connected
+2026-06-07 17:49:39,441 - INFO - Payment Processed
+2026-06-07 17:49:41,443 - INFO - Payment Processed
+2026-06-07 17:49:43,447 - INFO - Server Started
+2026-06-07 17:49:45,449 - INFO - API Request Received
+2026-06-07 17:49:47,451 - INFO - API Request Received
+2026-06-07 17:49:49,451 - INFO - Server Started
+2026-06-07 17:49:51,452 - ERROR - API Timeout
+2026-06-07 17:49:53,478 - INFO - Database Connected
+2026-06-07 17:49:55,479 - INFO - User Login Successful
+2026-06-07 17:49:57,480 - INFO - Server Started
+2026-06-07 17:49:59,482 - ERROR - Internal Server Error
+2026-06-07 17:50:01,484 - INFO - Database Connected
+2026-06-07 17:50:03,485 - ERROR - Internal Server Error
+2026-06-07 17:50:05,486 - INFO - User Login Successful
+2026-06-07 17:50:07,488 - INFO - User Login Successful
+2026-06-07 17:50:09,489 - INFO - API Request Received
+2026-06-07 17:50:11,490 - INFO - User Login Successful
+2026-06-07 17:50:13,492 - INFO - Payment Processed
+2026-06-07 17:50:15,493 - INFO - API Request Received
+2026-06-07 17:50:17,495 - INFO - User Login Successful
+2026-06-07 17:50:19,494 - ERROR - Internal Server Error
+2026-06-07 17:50:21,496 - ERROR - Internal Server Error
+2026-06-07 17:50:23,498 - INFO - Database Connected
+2026-06-07 17:50:25,499 - INFO - API Request Received
+2026-06-07 17:50:27,501 - INFO - Server Started
+2026-06-07 17:50:29,503 - ERROR - API Timeout
+2026-06-07 17:50:31,504 - INFO - Payment Processed
+2026-06-07 17:50:33,505 - INFO - Server Started
+2026-06-07 17:50:35,507 - INFO - API Request Received
+2026-06-07 17:50:37,508 - INFO - Payment Processed
+2026-06-07 17:50:39,510 - INFO - API Request Received
+2026-06-07 17:50:41,512 - INFO - User Login Successful
+2026-06-07 17:50:43,513 - INFO - Payment Processed
+2026-06-07 17:50:45,515 - INFO - Payment Processed
+2026-06-07 17:50:47,516 - INFO - Server Started
+2026-06-07 17:50:49,515 - INFO - Payment Processed
+2026-06-07 17:50:51,517 - ERROR - Database Connection Failed
+2026-06-07 17:50:53,518 - INFO - Database Connected
+2026-06-07 17:50:55,520 - INFO - User Login Successful
+2026-06-07 17:50:57,521 - INFO - User Login Successful
+2026-06-07 17:50:59,523 - INFO - User Login Successful
+2026-06-07 17:51:01,525 - INFO - User Login Successful
+2026-06-07 17:51:03,526 - INFO - API Request Received
+2026-06-07 17:51:05,528 - INFO - Server Started
+2026-06-07 17:51:07,529 - INFO - Database Connected
+2026-06-07 17:51:09,530 - INFO - API Request Received
+2026-06-07 17:51:11,531 - INFO - Payment Processed
+2026-06-07 17:51:13,533 - INFO - Server Started
+2026-06-07 17:51:15,534 - ERROR - Authentication Failed
+2026-06-07 17:51:17,536 - INFO - User Login Successful
+2026-06-07 17:51:19,536 - INFO - API Request Received
+2026-06-07 17:51:21,537 - INFO - User Login Successful
+2026-06-07 17:51:23,539 - INFO - API Request Received
+2026-06-07 17:51:25,540 - INFO - Server Started
+2026-06-07 17:51:27,542 - INFO - Database Connected
+2026-06-07 17:51:29,543 - INFO - Payment Processed
+2026-06-07 17:51:31,545 - INFO - User Login Successful
+2026-06-07 17:51:33,546 - INFO - Payment Processed
+2026-06-07 17:51:35,548 - INFO - API Request Received
+2026-06-07 17:51:37,549 - ERROR - Internal Server Error
+2026-06-07 17:51:39,569 - INFO - Database Connected
+2026-06-07 17:51:41,570 - ERROR - Authentication Failed
+2026-06-07 17:51:43,572 - INFO - API Request Received
+2026-06-07 17:51:45,573 - INFO - API Request Received
+2026-06-07 17:51:47,574 - INFO - Payment Processed
+2026-06-07 17:51:49,572 - INFO - Payment Processed
+2026-06-07 17:51:51,573 - INFO - User Login Successful
+2026-06-07 17:51:53,575 - INFO - User Login Successful
+2026-06-07 17:51:55,576 - INFO - Payment Processed
+2026-06-07 17:51:57,578 - INFO - User Login Successful
+2026-06-07 17:51:59,580 - INFO - User Login Successful
+2026-06-07 17:52:01,581 - INFO - Database Connected
+2026-06-07 17:52:03,583 - ERROR - Internal Server Error
+2026-06-07 17:52:05,585 - INFO - API Request Received
+2026-06-07 17:52:07,586 - INFO - Server Started
+2026-06-07 17:52:09,588 - ERROR - Authentication Failed
+2026-06-07 17:52:11,589 - INFO - Database Connected
+2026-06-07 17:52:13,591 - INFO - Database Connected
+2026-06-07 17:52:15,592 - INFO - Database Connected
+2026-06-07 17:52:17,593 - INFO - User Login Successful
+2026-06-07 17:52:19,592 - INFO - Database Connected
+2026-06-07 17:52:21,593 - INFO - API Request Received
+2026-06-07 17:52:24,092 - ERROR - Internal Server Error
+2026-06-07 17:52:26,094 - INFO - Database Connected
+2026-06-07 17:52:28,095 - INFO - Database Connected
+2026-06-07 17:52:30,097 - INFO - Database Connected
+2026-06-07 17:52:32,099 - ERROR - API Timeout
+2026-06-07 17:52:34,100 - ERROR - API Timeout
+2026-06-07 17:52:36,102 - INFO - Database Connected
+2026-06-07 17:52:38,103 - INFO - Database Connected
+2026-06-07 17:52:40,105 - INFO - API Request Received
+2026-06-07 17:52:42,108 - INFO - Database Connected
+2026-06-07 17:52:44,110 - ERROR - Authentication Failed
+2026-06-07 17:52:46,111 - INFO - User Login Successful
+2026-06-07 17:52:48,115 - INFO - Database Connected
+2026-06-07 17:52:50,114 - INFO - Payment Processed
+2026-06-07 17:52:52,116 - ERROR - Database Connection Failed
+2026-06-07 17:52:54,118 - INFO - API Request Received
+2026-06-07 17:52:56,120 - INFO - API Request Received
+2026-06-07 17:52:58,122 - INFO - Database Connected
+2026-06-07 17:53:00,123 - INFO - API Request Received
+2026-06-07 17:53:02,125 - INFO - Payment Processed
+2026-06-07 17:53:04,126 - INFO - Payment Processed
+2026-06-07 17:53:06,128 - INFO - API Request Received
+2026-06-07 17:53:08,129 - INFO - Payment Processed
+2026-06-07 17:53:10,131 - INFO - API Request Received
+2026-06-07 17:53:12,133 - INFO - Server Started
+2026-06-07 17:53:14,135 - INFO - API Request Received
+2026-06-07 17:53:16,136 - INFO - Payment Processed
+2026-06-07 17:53:18,138 - INFO - Payment Processed
+2026-06-07 17:53:20,137 - INFO - API Request Received
+2026-06-07 17:53:22,139 - INFO - Server Started
+2026-06-07 17:53:24,140 - INFO - API Request Received
+2026-06-07 17:53:26,141 - ERROR - Database Connection Failed
+2026-06-07 17:53:28,144 - INFO - Payment Processed
+2026-06-07 17:53:30,146 - ERROR - API Timeout
+2026-06-07 17:53:32,148 - INFO - Server Started
+2026-06-07 17:53:34,149 - INFO - User Login Successful
+2026-06-07 17:53:36,152 - INFO - Server Started
+2026-06-07 17:53:38,154 - INFO - User Login Successful
+2026-06-07 17:53:40,156 - INFO - Database Connected
+2026-06-07 17:53:42,158 - INFO - API Request Received
+2026-06-07 17:53:44,160 - INFO - Database Connected
+2026-06-07 17:53:46,162 - INFO - API Request Received
+2026-06-07 17:53:48,163 - INFO - Payment Processed
+2026-06-07 17:53:50,162 - INFO - Payment Processed
+2026-06-07 17:53:52,163 - INFO - Payment Processed
+2026-06-07 17:53:54,165 - INFO - User Login Successful
+2026-06-07 17:53:56,167 - ERROR - Authentication Failed
+2026-06-07 17:53:58,168 - INFO - Server Started
+2026-06-07 17:54:00,170 - INFO - Server Started
+2026-06-07 17:54:02,171 - INFO - User Login Successful
+2026-06-07 17:54:04,173 - INFO - Server Started
+2026-06-07 17:54:06,175 - INFO - API Request Received
+2026-06-07 17:54:08,177 - ERROR - Database Connection Failed
+2026-06-07 17:54:10,179 - INFO - Payment Processed
+2026-06-07 17:54:12,180 - INFO - API Request Received
+2026-06-07 17:54:14,182 - INFO - User Login Successful
+2026-06-07 17:54:16,183 - ERROR - Authentication Failed
+2026-06-07 17:54:18,185 - INFO - Server Started
+2026-06-07 17:54:20,184 - INFO - Server Started
+2026-06-07 17:54:22,185 - INFO - Server Started
+2026-06-07 17:54:24,187 - INFO - API Request Received
+2026-06-07 17:54:26,188 - INFO - Database Connected
+2026-06-07 17:54:28,190 - ERROR - Database Connection Failed
+2026-06-07 17:54:30,192 - ERROR - Internal Server Error
+2026-06-07 17:54:32,194 - ERROR - Authentication Failed
+2026-06-07 17:54:34,196 - INFO - User Login Successful
+2026-06-07 17:54:36,198 - ERROR - Database Connection Failed
+2026-06-07 17:54:38,199 - INFO - Payment Processed
+2026-06-07 17:54:40,201 - INFO - User Login Successful
+2026-06-07 17:54:42,203 - INFO - API Request Received
+2026-06-07 17:54:44,205 - INFO - Server Started
+2026-06-07 17:54:46,206 - ERROR - API Timeout
+2026-06-07 17:54:48,208 - INFO - Database Connected
+2026-06-07 17:54:50,212 - INFO - API Request Received
+2026-06-07 17:54:52,213 - INFO - Database Connected
+2026-06-07 17:54:54,215 - ERROR - Authentication Failed
+2026-06-07 17:54:56,216 - ERROR - API Timeout
+2026-06-07 17:54:58,218 - INFO - User Login Successful
+2026-06-07 17:55:00,219 - INFO - Database Connected
+2026-06-07 17:55:02,220 - ERROR - Database Connection Failed
+2026-06-07 17:55:04,222 - INFO - Payment Processed
+2026-06-07 17:55:06,224 - INFO - Server Started
+2026-06-07 17:55:08,226 - INFO - API Request Received
+2026-06-07 17:55:10,227 - INFO - Payment Processed
+2026-06-07 17:55:12,228 - INFO - Payment Processed
+2026-06-07 17:55:14,230 - INFO - User Login Successful
+2026-06-07 17:55:16,232 - INFO - User Login Successful
+2026-06-07 17:55:18,233 - INFO - Server Started
+2026-06-07 17:55:20,255 - ERROR - Internal Server Error
+2026-06-07 17:55:22,257 - INFO - User Login Successful
+2026-06-07 17:55:24,258 - INFO - API Request Received
+2026-06-07 17:55:26,260 - INFO - User Login Successful
+2026-06-07 17:55:28,261 - INFO - Payment Processed
+2026-06-07 17:55:30,262 - ERROR - Authentication Failed
+2026-06-07 17:55:32,263 - ERROR - API Timeout
+2026-06-07 17:55:34,265 - ERROR - Database Connection Failed
+2026-06-07 17:55:36,267 - INFO - Payment Processed
+2026-06-07 17:55:38,268 - ERROR - Internal Server Error
+2026-06-07 17:55:40,269 - INFO - User Login Successful
+2026-06-07 17:55:42,272 - ERROR - Internal Server Error
+2026-06-07 17:55:44,274 - INFO - Payment Processed
+2026-06-07 17:55:46,277 - INFO - Server Started
+2026-06-07 17:55:48,279 - INFO - Server Started
+2026-06-07 17:55:50,278 - INFO - Database Connected
+2026-06-07 17:55:52,279 - INFO - User Login Successful
+2026-06-07 17:55:54,281 - INFO - Database Connected
+2026-06-07 17:55:56,282 - ERROR - API Timeout
+2026-06-07 17:55:58,283 - INFO - Database Connected
+2026-06-07 17:56:00,285 - INFO - Payment Processed
+2026-06-07 17:56:02,287 - INFO - Database Connected
+2026-06-07 17:56:04,288 - INFO - User Login Successful
+2026-06-07 17:56:06,289 - ERROR - Internal Server Error
+2026-06-07 17:56:08,292 - INFO - User Login Successful
+2026-06-07 17:56:10,293 - INFO - User Login Successful
+2026-06-07 17:56:12,295 - INFO - Database Connected
+2026-06-07 17:56:14,296 - INFO - Database Connected
+2026-06-07 17:56:16,298 - INFO - API Request Received
+2026-06-07 17:56:18,297 - INFO - Payment Processed
+2026-06-07 17:56:20,298 - ERROR - Internal Server Error
+2026-06-07 17:56:22,300 - ERROR - Authentication Failed
+2026-06-07 17:56:24,302 - INFO - User Login Successful
+2026-06-07 17:56:26,303 - INFO - Server Started
+2026-06-07 17:56:28,304 - INFO - Payment Processed
+2026-06-07 17:56:30,306 - INFO - Server Started
+2026-06-07 17:56:32,307 - INFO - API Request Received
+2026-06-07 17:56:34,308 - INFO - User Login Successful
+2026-06-07 17:56:36,310 - INFO - Database Connected
+2026-06-07 17:56:38,311 - INFO - Database Connected
+2026-06-07 17:56:40,313 - INFO - API Request Received
+2026-06-07 17:56:42,315 - INFO - Database Connected
+2026-06-07 17:56:44,317 - ERROR - Database Connection Failed
+2026-06-07 17:56:46,319 - ERROR - Internal Server Error
+2026-06-07 17:56:48,317 - ERROR - API Timeout
+2026-06-07 17:56:50,319 - INFO - User Login Successful
+2026-06-07 17:56:52,321 - INFO - API Request Received
+2026-06-07 17:56:54,323 - ERROR - Authentication Failed
+2026-06-07 17:56:56,325 - INFO - API Request Received
+2026-06-07 17:56:58,327 - INFO - API Request Received
+2026-06-07 17:57:00,329 - ERROR - Internal Server Error
+2026-06-07 17:57:02,331 - INFO - Database Connected
+2026-06-07 17:57:04,332 - INFO - Server Started
+2026-06-07 17:57:06,334 - INFO - Server Started
+2026-06-07 17:57:08,336 - INFO - Server Started
+2026-06-07 17:57:10,338 - INFO - Payment Processed
+2026-06-07 17:57:12,349 - ERROR - API Timeout
+2026-06-07 17:57:14,351 - ERROR - Internal Server Error
+2026-06-07 17:57:16,352 - INFO - API Request Received
+2026-06-07 17:57:18,351 - INFO - API Request Received
+2026-06-07 17:57:20,352 - INFO - API Request Received
+2026-06-07 17:57:22,354 - ERROR - Internal Server Error
+2026-06-07 17:57:24,356 - INFO - Database Connected
+2026-06-07 17:57:26,358 - INFO - Database Connected
+2026-06-07 17:57:28,359 - INFO - Payment Processed
+2026-06-07 17:57:30,361 - INFO - Database Connected
+2026-06-07 17:57:32,362 - INFO - User Login Successful
+2026-06-07 17:57:34,364 - INFO - User Login Successful
+2026-06-07 17:57:36,366 - INFO - API Request Received
+2026-06-07 17:57:38,367 - INFO - User Login Successful
+2026-06-07 17:57:40,369 - INFO - Payment Processed
+2026-06-07 17:57:42,370 - INFO - User Login Successful
+2026-06-07 17:57:44,372 - ERROR - Database Connection Failed
+2026-06-07 17:57:46,373 - INFO - Payment Processed
+2026-06-07 17:57:48,372 - INFO - User Login Successful
+2026-06-07 17:57:50,374 - INFO - API Request Received
+2026-06-07 17:57:52,375 - INFO - User Login Successful
+2026-06-07 17:57:54,377 - INFO - Server Started
+2026-06-07 17:57:56,378 - INFO - Payment Processed
+2026-06-07 17:57:58,379 - ERROR - API Timeout
+2026-06-07 17:58:00,381 - INFO - Server Started
+2026-06-07 17:58:02,382 - INFO - User Login Successful
+2026-06-07 17:58:04,383 - ERROR - Database Connection Failed
+2026-06-07 17:58:06,384 - INFO - Server Started
+2026-06-07 17:58:08,386 - INFO - Server Started
+2026-06-07 17:58:10,387 - INFO - Payment Processed
+2026-06-07 17:58:12,389 - INFO - Database Connected
+2026-06-07 17:58:14,390 - INFO - Database Connected
+2026-06-07 17:58:16,391 - INFO - API Request Received
+2026-06-07 17:58:18,389 - ERROR - API Timeout
+2026-06-07 17:58:20,391 - INFO - Server Started
+2026-06-07 17:58:22,393 - INFO - API Request Received
+2026-06-07 17:58:24,394 - ERROR - Authentication Failed
+2026-06-07 17:58:26,396 - INFO - Server Started
+2026-06-07 17:58:28,397 - INFO - API Request Received
+2026-06-07 17:58:30,399 - ERROR - Internal Server Error
+2026-06-07 17:58:32,400 - INFO - Payment Processed
+2026-06-07 17:58:34,402 - ERROR - Internal Server Error
+2026-06-07 17:58:36,404 - INFO - Payment Processed
+2026-06-07 17:58:38,405 - INFO - Server Started
+2026-06-07 17:58:40,406 - ERROR - Internal Server Error
+2026-06-07 17:58:42,408 - INFO - Server Started
+2026-06-07 17:58:44,410 - INFO - User Login Successful
+2026-06-07 17:58:46,411 - ERROR - Database Connection Failed
+2026-06-07 17:58:48,410 - INFO - Server Started
+2026-06-07 17:58:50,412 - INFO - Server Started
+2026-06-07 17:58:52,414 - ERROR - Internal Server Error
+2026-06-07 17:58:54,416 - INFO - User Login Successful
+2026-06-07 17:58:56,417 - INFO - User Login Successful
+2026-06-07 17:58:58,419 - ERROR - API Timeout
+2026-06-07 17:59:00,421 - INFO - User Login Successful
+2026-06-07 17:59:02,422 - INFO - Payment Processed
+2026-06-07 17:59:04,424 - ERROR - Database Connection Failed
+2026-06-07 17:59:06,425 - INFO - Server Started
+2026-06-07 17:59:08,427 - ERROR - Database Connection Failed
+2026-06-07 17:59:10,428 - ERROR - Authentication Failed
+2026-06-07 17:59:12,430 - INFO - API Request Received
+2026-06-07 17:59:14,431 - ERROR - Authentication Failed
+2026-06-07 17:59:16,432 - INFO - User Login Successful
+2026-06-07 17:59:18,430 - INFO - User Login Successful
+2026-06-07 17:59:20,432 - INFO - User Login Successful
+2026-06-07 17:59:22,433 - INFO - Payment Processed
+2026-06-07 17:59:24,435 - INFO - Payment Processed
+2026-06-07 17:59:26,436 - INFO - Server Started
+2026-06-07 17:59:28,438 - INFO - API Request Received
+2026-06-07 17:59:30,440 - ERROR - Database Connection Failed
+2026-06-07 17:59:32,441 - INFO - API Request Received
+2026-06-07 17:59:34,443 - ERROR - Authentication Failed
+2026-06-07 17:59:36,445 - INFO - User Login Successful
+2026-06-07 17:59:38,446 - ERROR - Database Connection Failed
+2026-06-07 17:59:40,447 - INFO - Payment Processed
+2026-06-07 17:59:42,449 - INFO - User Login Successful
+2026-06-07 17:59:44,450 - ERROR - API Timeout
+2026-06-07 17:59:46,451 - INFO - Payment Processed
+2026-06-07 17:59:48,451 - ERROR - Authentication Failed
+2026-06-07 17:59:50,453 - INFO - Database Connected
+2026-06-07 17:59:52,454 - INFO - User Login Successful
+2026-06-07 17:59:54,455 - INFO - User Login Successful
+2026-06-07 17:59:56,457 - ERROR - API Timeout
+2026-06-07 17:59:58,459 - INFO - Server Started
+2026-06-07 18:00:00,460 - INFO - User Login Successful
+2026-06-07 18:00:02,461 - INFO - Payment Processed
+2026-06-07 18:00:04,464 - INFO - User Login Successful
+2026-06-07 18:00:06,466 - INFO - Server Started
+2026-06-07 18:00:08,467 - INFO - Database Connected
+2026-06-07 18:00:10,468 - ERROR - Internal Server Error
+2026-06-07 18:00:12,469 - INFO - Payment Processed
+2026-06-07 18:00:14,471 - INFO - Payment Processed
+2026-06-07 18:00:16,485 - INFO - API Request Received
+2026-06-07 18:00:18,484 - INFO - API Request Received
+2026-06-07 18:00:20,486 - ERROR - Authentication Failed
+2026-06-07 18:00:22,489 - INFO - Server Started
+2026-06-07 18:00:24,490 - ERROR - Database Connection Failed
+2026-06-07 18:00:26,492 - INFO - API Request Received
+2026-06-07 18:00:28,494 - ERROR - Internal Server Error
+2026-06-07 18:00:30,496 - INFO - Server Started
+2026-06-07 18:00:32,497 - INFO - API Request Received
+2026-06-07 18:00:34,498 - ERROR - Authentication Failed
+2026-06-07 18:00:36,500 - INFO - API Request Received
+2026-06-07 18:00:38,502 - INFO - Database Connected
+2026-06-07 18:00:40,503 - INFO - User Login Successful
+2026-06-07 18:00:42,504 - ERROR - Internal Server Error
+2026-06-07 18:00:44,506 - ERROR - Authentication Failed
+2026-06-07 18:00:46,508 - INFO - Server Started
+2026-06-07 18:00:48,507 - INFO - Database Connected
+2026-06-07 18:00:50,509 - INFO - API Request Received
+2026-06-07 18:00:52,511 - INFO - Database Connected
+2026-06-07 18:00:54,513 - INFO - API Request Received
+2026-06-07 18:00:56,515 - ERROR - API Timeout
+2026-06-07 18:00:58,518 - INFO - Database Connected
+2026-06-07 18:01:00,519 - ERROR - Internal Server Error
+2026-06-07 18:01:02,520 - ERROR - Authentication Failed
+2026-06-07 18:01:04,522 - INFO - User Login Successful
+2026-06-07 18:01:06,539 - INFO - Database Connected
+2026-06-07 18:01:08,541 - INFO - Payment Processed
+2026-06-07 18:01:10,542 - INFO - API Request Received
+2026-06-07 18:01:12,544 - INFO - API Request Received
+2026-06-07 18:01:14,546 - INFO - User Login Successful
+2026-06-07 18:01:16,547 - INFO - API Request Received
+2026-06-07 18:01:18,547 - ERROR - Database Connection Failed
+2026-06-07 18:01:20,549 - INFO - Server Started
+2026-06-07 18:01:22,550 - INFO - Server Started
+2026-06-07 18:01:24,551 - INFO - Payment Processed
+2026-06-07 18:01:26,553 - INFO - User Login Successful
+2026-06-07 18:01:28,555 - ERROR - Authentication Failed
+2026-06-07 18:01:30,556 - INFO - API Request Received
+2026-06-07 18:01:32,558 - INFO - Database Connected
+2026-06-07 18:01:34,559 - INFO - User Login Successful
+2026-06-07 18:01:36,561 - INFO - User Login Successful
+2026-06-07 18:01:38,563 - INFO - Database Connected
+2026-06-07 18:01:40,564 - INFO - Database Connected
+2026-06-07 18:01:42,566 - INFO - Database Connected
+2026-06-07 18:01:44,567 - ERROR - Database Connection Failed
+2026-06-07 18:01:46,568 - INFO - API Request Received
+2026-06-07 18:01:48,566 - INFO - API Request Received
+2026-06-07 18:01:50,568 - INFO - User Login Successful
+2026-06-07 18:01:52,570 - INFO - API Request Received
+2026-06-07 18:01:54,573 - ERROR - Internal Server Error
+2026-06-07 18:01:56,574 - INFO - API Request Received
+2026-06-07 18:01:58,576 - INFO - Server Started
+2026-06-07 18:02:00,579 - INFO - Database Connected
+2026-06-07 18:02:02,580 - INFO - User Login Successful
+2026-06-07 18:02:04,581 - INFO - Payment Processed
+2026-06-07 18:02:06,583 - INFO - Payment Processed
+2026-06-07 18:02:08,584 - INFO - Server Started
+2026-06-07 18:02:10,585 - ERROR - API Timeout
+2026-06-07 18:02:12,587 - INFO - Server Started
+2026-06-07 18:02:14,589 - INFO - Server Started
+2026-06-07 18:02:16,590 - INFO - Payment Processed
+2026-06-07 18:02:18,589 - INFO - Payment Processed
+2026-06-07 18:02:20,590 - INFO - Server Started
+2026-06-07 18:02:22,591 - INFO - Payment Processed
+2026-06-07 18:02:24,593 - INFO - Payment Processed
+2026-06-07 18:02:26,594 - INFO - User Login Successful
+2026-06-07 18:02:28,595 - INFO - Payment Processed
+2026-06-07 18:02:30,596 - INFO - Database Connected
+2026-06-07 18:02:32,598 - ERROR - Database Connection Failed
+2026-06-07 18:02:34,600 - ERROR - Internal Server Error
+2026-06-07 18:02:36,601 - ERROR - Internal Server Error
+2026-06-07 18:02:38,602 - INFO - Payment Processed
+2026-06-07 18:02:40,603 - ERROR - API Timeout
+2026-06-07 18:02:42,605 - INFO - User Login Successful
+2026-06-07 18:02:44,607 - INFO - Payment Processed
+2026-06-07 18:02:46,609 - ERROR - Authentication Failed
+2026-06-07 18:02:48,609 - INFO - User Login Successful
+2026-06-07 18:02:50,610 - INFO - Database Connected
+2026-06-07 18:02:52,612 - ERROR - Authentication Failed
+2026-06-07 18:02:54,613 - INFO - Database Connected
